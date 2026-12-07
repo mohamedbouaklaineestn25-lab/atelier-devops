@@ -1,3 +1,4 @@
+
 // Calcule la moyenne d'une liste de notes (sur 20)
 function moyenne(notes) {
   if (notes.length === 0) return 0;
@@ -7,6 +8,7 @@ function moyenne(notes) {
 
 // Donne la mention correspondant à une moyenne
 function mention(moy) {
+  if (moy >= 18) return "Excellent";
   if (moy >= 16) return "Très bien";
   if (moy >= 14) return "Bien";
   if (moy >= 12) return "Assez bien";

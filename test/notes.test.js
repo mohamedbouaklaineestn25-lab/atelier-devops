@@ -1,3 +1,4 @@
+
 const test = require("node:test");
 const assert = require("node:assert");
 const { moyenne, mention } = require("../src/notes.js");
@@ -14,6 +15,7 @@ test("moyenne d'une liste vide = 0", () => {
 
 
 test("mentions", () => {
+  assert.strictEqual(mention(18), "Excellent");
   assert.strictEqual(mention(16.5), "Très bien");
   assert.strictEqual(mention(12), "Assez bien");
   assert.strictEqual(mention(9.99), "Non validé");
